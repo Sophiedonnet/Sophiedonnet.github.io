@@ -64,6 +64,8 @@ website:
       - text: "Mediation"
         icon: emoji-smile
         menu:
+          - text: "Science outreach (EN)"
+            href: mediation_en.qmd
           - text: "Médiation scientifique (FR)"
             href: mediation.qmd
     right:

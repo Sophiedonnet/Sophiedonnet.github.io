@@ -1,0 +1,46 @@
+---
+title: "Science outreach"
+lang: en
+---
+
+[🇫🇷 Version française](mediation.qmd){style="float:right; font-size:0.9em;"}
+
+<br>
+
+![](img/filles_et_sciences.jpg){fig-alt="Illustration: International Day of Women and Girls in Science" fig-align="center" width="50%"}
+
+[Image by [magnific](https://www.magnific.com/fr/vecteurs-libre/journee-internationale-femmes-filles-dans-science_133721452.htm)]{style="display:block; text-align:center; font-size:0.8em; color:grey; margin-top:-1em;"}
+
+I am committed to encouraging young people, and especially girls, to pursue scientific careers. Mathematics and statistics still attract too few girls, often because they lack role models they can identify with, or a concrete picture of what a research career looks like.
+
+::: {.callout-tip icon="true"}
+## My conviction
+
+I am deeply convinced that part of the problem lies in the way we talk about research. We mostly showcase extraordinary scientific careers: Nobel prizes, groundbreaking discoveries, exceptional individuals. This gives the impression that research is reserved for a brilliant few, and many young people, especially girls, conclude that it is not for them. I would rather present research as it is in everyday life: a profession in which one *chooses* to become highly specialized in a field, out of curiosity and interest, rather than a matter of excellence.
+:::
+
+Through the activities below, I try to show what my job really is and how mathematics helps answer questions about the living world.
+
+## Les Mouettes Savantes
+
+<img src="img/mouette.jpeg" alt="Mouette" width="190px" align="right">
+
+With [Marie-Pierre Etienne](https://marieetienne.github.io/), [Anna Bonnet](https://annabonnet.github.io/), [Marie Perrot-Dockès](https://marie-perrotdockes.github.io/) and [Juliette Legrand](https://juliette_legrand.pages.math.cnrs.fr/), I organize a one-week internship for girls in their first year of high school (*Seconde*). To learn more about the [Mouettes Savantes](https://marieetienne.github.io/lesmouettessavantes/), you can watch this [video](https://www.youtube.com/watch?v=tYjVIsT2Qmo) (in French), filmed during the first edition.
+
+[Tiger mosquito project (in French) <img src="img/moustiquetigre.png" alt="Tiger mosquito" width="30px" align="right">](https://sophiedonnet.github.io/MoustiqueTigre/){.btn .btn-outline-primary}
+
+<br clear="all">
+
+## Fête de la Science
+
+At the [Fête de la Science](https://www.agroparistech.fr/agenda/agroparistech-participe-fete-science-2026) (France's national science festival), I present a poster on the capture-mark-recapture method to the general public, and especially to school pupils.
+
+[Download the poster (in French)](pdfFiles/fete_de_la_science_posters.pdf){.btn .btn-outline-primary}
+
+## Presenting my job
+
+I regularly present my job as a researcher in statistical learning for the life sciences to pupils and students. Here are the slides I used at the [Après-midi des lycéennes at Université Paris Dauphine 2026](https://www.ceremade.dauphine.fr/fr/actualites/apres-midi-des-lyceennes-dauphine-2026.html), an afternoon event for high-school girls.
+
+[Slides (in French)](docs/donnet_Dauphine_FillesMaths.html){.btn .btn-outline-primary}
+
+<br>

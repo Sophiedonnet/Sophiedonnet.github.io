@@ -3,6 +3,8 @@ title: "Médiation scientifique"
 lang: fr
 ---
 
+[🇬🇧 English version](mediation_en.qmd){style="float:right; font-size:0.9em;"}
+
 <br>
 
 ![](img/filles_et_sciences.jpg){fig-alt="Illustration : Journée internationale des femmes et des filles de science" fig-align="center" width="50%"}

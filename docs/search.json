@@ -207,7 +207,7 @@
     "href": "mediation.html",
     "title": "Médiation scientifique",
     "section": "",
-    "text": "Image de magnific\nJe m’engage pour encourager les jeunes, et tout particulièrement les jeunes filles, à s’orienter vers les carrières scientifiques. Les mathématiques et les statistiques attirent encore trop peu de filles, souvent faute de modèles auxquels s’identifier ou d’une image concrète de ce qu’est un métier de recherche.\nÀ travers les activités ci-dessous, j’essaie de montrer ce qu’est réellement mon métier et comment les mathématiques aident à répondre à des questions sur le vivant."
+    "text": "🇬🇧 English version\nImage de magnific\nJe m’engage pour encourager les jeunes, et tout particulièrement les jeunes filles, à s’orienter vers les carrières scientifiques. Les mathématiques et les statistiques attirent encore trop peu de filles, souvent faute de modèles auxquels s’identifier ou d’une image concrète de ce qu’est un métier de recherche.\nÀ travers les activités ci-dessous, j’essaie de montrer ce qu’est réellement mon métier et comment les mathématiques aident à répondre à des questions sur le vivant."
   },
   {
     "objectID": "mediation.html#les-mouettes-savantes",
@@ -236,5 +236,33 @@
     "title": "Médiation scientifique",
     "section": "Présenter mon métier",
     "text": "Présenter mon métier\n\nJe présente régulièrement mon métier de chercheuse en apprentissage statistique pour le vivant à des élèves et des étudiant·es. Voici les transparents que j’ai utilisés lors de l’après midi des lycéennes à Dauphine 2026 .\nPrésentation"
+  },
+  {
+    "objectID": "mediation_en.html",
+    "href": "mediation_en.html",
+    "title": "Science outreach",
+    "section": "",
+    "text": "🇫🇷 Version française\nImage by magnific\nI am committed to encouraging young people, and especially girls, to pursue scientific careers. Mathematics and statistics still attract too few girls, often because they lack role models they can identify with, or a concrete picture of what a research career looks like.\nThrough the activities below, I try to show what my job really is and how mathematics helps answer questions about the living world."
+  },
+  {
+    "objectID": "mediation_en.html#les-mouettes-savantes",
+    "href": "mediation_en.html#les-mouettes-savantes",
+    "title": "Science outreach",
+    "section": "Les Mouettes Savantes",
+    "text": "Les Mouettes Savantes\n\nWith Marie-Pierre Etienne, Anna Bonnet, Marie Perrot-Dockès and Juliette Legrand, I organize a one-week internship for girls in their first year of high school (Seconde). To learn more about the Mouettes Savantes, you can watch this video (in French), filmed during the first edition.\nTiger mosquito project (in French)"
+  },
+  {
+    "objectID": "mediation_en.html#fête-de-la-science",
+    "href": "mediation_en.html#fête-de-la-science",
+    "title": "Science outreach",
+    "section": "Fête de la Science",
+    "text": "Fête de la Science\nAt the Fête de la Science (France’s national science festival), I present a poster on the capture-mark-recapture method to the general public, and especially to school pupils.\nDownload the poster (in French)"
+  },
+  {
+    "objectID": "mediation_en.html#presenting-my-job",
+    "href": "mediation_en.html#presenting-my-job",
+    "title": "Science outreach",
+    "section": "Presenting my job",
+    "text": "Presenting my job\nI regularly present my job as a researcher in statistical learning for the life sciences to pupils and students. Here are the slides I used at the Après-midi des lycéennes at Université Paris Dauphine 2026, an afternoon event for high-school girls.\nSlides (in French)"
   }
 ]
