@@ -109,7 +109,7 @@
     "href": "index.html#contact-information",
     "title": "Sophie Donnet",
     "section": "Contact information",
-    "text": "Contact information\n\n Bureau E4.215, Bâtiment recherche E, Campus agronomique Paris-Saclay\n UMR MIA-Paris-Saclay, AgroParisTech, INRAE,  22 place de l’Agronomie,  91120 Palaiseau\n +33 (0)1 89 10 09 38\n sophie [dot] donnet [at] inrae [dot] fr\n\n\n\nLast update on 17/11/26 \n Photo prise par Jean-Baptiste Denis à l’occasion de la journée en l’honneur de Eric Parent."
+    "text": "Contact information\n\n Bureau E4.215, Bâtiment recherche E, Campus agronomique Paris-Saclay\n UMR MIA-Paris-Saclay, AgroParisTech, INRAE,  22 place de l’Agronomie,  91120 Palaiseau\n +33 (0)1 89 10 09 38\n sophie [dot] donnet [at] inrae [dot] fr\n\n\n\nLast update on 15/12/26 \n Photo prise par Jean-Baptiste Denis à l’occasion de la journée en l’honneur de Eric Parent."
   },
   {
     "objectID": "mouettes.html",
@@ -201,5 +201,40 @@
     "title": "Past and current students",
     "section": " Master 1",
     "text": "Master 1\nAntoine Malet (2024), Thomas Vrignaud (2019), Jocelyn Vanhonacker (2018), Wei Huang (2010)"
+  },
+  {
+    "objectID": "mediation.html",
+    "href": "mediation.html",
+    "title": "Médiation scientifique",
+    "section": "",
+    "text": "Image de magnific\nJe m’engage pour encourager les jeunes, et tout particulièrement les jeunes filles, à s’orienter vers les carrières scientifiques. Les mathématiques et les statistiques attirent encore trop peu de filles, souvent faute de modèles auxquels s’identifier ou d’une image concrète de ce qu’est un métier de recherche.\nÀ travers les activités ci-dessous, j’essaie de montrer ce qu’est réellement mon métier et comment les mathématiques aident à répondre à des questions sur le vivant."
+  },
+  {
+    "objectID": "mediation.html#les-mouettes-savantes",
+    "href": "mediation.html#les-mouettes-savantes",
+    "title": "Médiation scientifique",
+    "section": "Les Mouettes Savantes",
+    "text": "Les Mouettes Savantes\n\nAvec Marie-Pierre Etienne, Anna Bonnet, Marie Perrot-Dockès et Juliette Legrand, nous organisons une semaine de stage réservée aux lycéennes de Seconde. Pour en savoir plus sur les Mouettes Savantes, vous pouvez regarder cette vidéo tournée lors de la première édition.\nProjet Moustique Tigre ici"
+  },
+  {
+    "objectID": "mediation.html#fête-de-la-science",
+    "href": "mediation.html#fête-de-la-science",
+    "title": "Médiation scientifique",
+    "section": "Fête de la Science",
+    "text": "Fête de la Science\n\nLors de la Fête de la Science, je présente au grand public, et en particulier aux élèves, un poster sur la méthode de capture-marquage-recapture.\nTélécharger le poster"
+  },
+  {
+    "objectID": "mediation.html#presenting-my-job",
+    "href": "mediation.html#presenting-my-job",
+    "title": "Science outreach",
+    "section": "Presenting my job",
+    "text": "Presenting my job\n\nI regularly present my job as a researcher in statistics to pupils and students. These are the slides I used recently ([CONTEXT]).\nDownload the slides"
+  },
+  {
+    "objectID": "mediation.html#présenter-mon-métier",
+    "href": "mediation.html#présenter-mon-métier",
+    "title": "Médiation scientifique",
+    "section": "Présenter mon métier",
+    "text": "Présenter mon métier\n\nJe présente régulièrement mon métier de chercheuse en apprentissage statistique pour le vivant à des élèves et des étudiant·es. Voici les transparents que j’ai utilisés lors de l’après midi des lycéennes à Dauphine 2026 .\nPrésentation"
   }
 ]

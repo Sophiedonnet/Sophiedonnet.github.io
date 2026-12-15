@@ -48,21 +48,24 @@ website:
       - text: "Teaching"
         icon: laptop
         menu:
+          - text: "Latent variable models (Master MathSV)"
+            href: https://sophiedonnet.github.io/LatentVariableModelsCourse/
           - text: "Bayesian Statistics"
             href: bayesian_stat.qmd
           - text: "Linear model"
             href: linearmodel.qmd
-          - text: "Network data"
+          - text: "---"
+          - text: "Networks"
+          - text: "Probabilistic models for networks"
             href: https://sophiedonnet.github.io/IntroductionToBlockModels/
-          - text: "Latent variable models"
-            href: https://sophiedonnet.github.io/LatentVariableModelsCourse/
-          - text: "Urban pollination networks"
+          - text: "Analysis of urban pollination networks"
             href: urban_networks.qmd
+          
       - text: "Mediation"
         icon: emoji-smile
         menu:
-          - text: "Mouettes savantes"
-            href: mouettes.qmd
+          - text: "Médiation scientifique (FR)"
+            href: mediation.qmd
     right:
       - text: "On the web"
         menu:

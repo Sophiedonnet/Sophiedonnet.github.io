@@ -1,0 +1,48 @@
+---
+title: "Médiation scientifique"
+lang: fr
+---
+
+<br>
+
+![](img/filles_et_sciences.jpg){fig-alt="Illustration : Journée internationale des femmes et des filles de science" fig-align="center" width="50%"}
+
+[Image de [magnific](https://www.magnific.com/fr/vecteurs-libre/journee-internationale-femmes-filles-dans-science_133721452.htm)]{style="display:block; text-align:center; font-size:0.8em; color:grey; margin-top:-1em;"}
+
+Je m'engage pour encourager les jeunes, et tout particulièrement les jeunes filles, à s'orienter vers les carrières scientifiques. Les mathématiques et les statistiques attirent encore trop peu de filles, souvent faute de modèles auxquels s'identifier ou d'une image concrète de ce qu'est un métier de recherche.
+
+::: {.callout-tip icon="true"}
+## Ma conviction
+
+Je suis profondément convaincue qu'une partie du problème vient de la façon dont nous parlons de la recherche. Nous mettons surtout en avant des carrières scientifiques extraordinaires : prix Nobel, découvertes révolutionnaires, personnalités d'exception. On donne ainsi l'impression que la recherche est réservée à quelques esprits brillants, et beaucoup de jeunes, en particulier les filles, en concluent que ce n'est pas pour eux. Je préfère présenter la recherche telle qu'elle est au quotidien : un métier dans lequel on *choisit* de devenir très spécialisé·e dans un domaine, par curiosité et par goût, et non une affaire d'excellence.
+:::
+
+À travers les activités ci-dessous, j'essaie de montrer ce qu'est réellement mon métier et comment les mathématiques aident à répondre à des questions sur le vivant.
+
+## Les Mouettes Savantes
+
+<img src="img/mouette.jpeg" alt="Mouette" width="190px" align="right">
+
+Avec [Marie-Pierre Etienne](https://marieetienne.github.io/), [Anna Bonnet](https://annabonnet.github.io/), [Marie Perrot-Dockès](https://marie-perrotdockes.github.io/) et [Juliette Legrand](https://juliette_legrand.pages.math.cnrs.fr/), nous organisons une semaine de stage réservée aux lycéennes de Seconde. Pour en savoir plus sur les [Mouettes Savantes](https://marieetienne.github.io/lesmouettessavantes/), vous pouvez regarder cette [vidéo](https://www.youtube.com/watch?v=tYjVIsT2Qmo) tournée lors de la première édition.
+
+
+
+[Projet Moustique Tigre ici <img src="img/moustiquetigre.png" alt="Moustique tigre" width="30px" align="right">](https://sophiedonnet.github.io/MoustiqueTigre/){.btn .btn-outline-primary}
+
+<br clear="all">
+
+## Fête de la Science
+
+<!-- TODO: add the poster file (e.g. pdfFiles/poster_fete_science.pdf) -->
+Lors de la [Fête de la Science](https://www.agroparistech.fr/agenda/agroparistech-participe-fete-science-2026), je présente au grand public, et en particulier aux élèves, un poster sur la méthode de capture-marquage-recapture.
+
+[Télécharger le poster](pdfFiles/fete_de_la_science_posters.pdf){.btn .btn-outline-primary}
+
+## Présenter mon métier
+
+<!-- TODO: add the slides file (e.g. pdfFiles/presentation_metier.pdf) and the context (audience, date) -->
+Je présente régulièrement mon métier de chercheuse en apprentissage statistique  pour le vivant à des élèves et des étudiant·es. Voici les transparents que j'ai utilisés lors de [l'après midi des lycéennes à Dauphine 2026](https://www.ceremade.dauphine.fr/fr/actualites/apres-midi-des-lyceennes-dauphine-2026.html) .
+
+[Présentation](docs/donnet_Dauphine_FillesMaths.html){.btn .btn-outline-primary}
+
+<br>
