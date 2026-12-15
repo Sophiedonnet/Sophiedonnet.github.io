@@ -41,6 +41,6 @@ At the [Fête de la Science](https://www.agroparistech.fr/agenda/agroparistech-p
 
 I regularly present my job as a researcher in statistical learning for the life sciences to pupils and students. Here are the slides I used at the [Après-midi des lycéennes at Université Paris Dauphine 2026](https://www.ceremade.dauphine.fr/fr/actualites/apres-midi-des-lyceennes-dauphine-2026.html), an afternoon event for high-school girls.
 
-[Slides (in French)](docs/donnet_Dauphine_FillesMaths.html){.btn .btn-outline-primary}
+[Slides (in French)](slides/donnet_Dauphine_FillesMaths.html){.btn .btn-outline-primary}
 
 <br>

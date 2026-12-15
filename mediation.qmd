@@ -45,6 +45,6 @@ Lors de la [Fête de la Science](https://www.agroparistech.fr/agenda/agropariste
 <!-- TODO: add the slides file (e.g. pdfFiles/presentation_metier.pdf) and the context (audience, date) -->
 Je présente régulièrement mon métier de chercheuse en apprentissage statistique  pour le vivant à des élèves et des étudiant·es. Voici les transparents que j'ai utilisés lors de [l'après midi des lycéennes à Dauphine 2026](https://www.ceremade.dauphine.fr/fr/actualites/apres-midi-des-lyceennes-dauphine-2026.html) .
 
-[Présentation](docs/donnet_Dauphine_FillesMaths.html){.btn .btn-outline-primary}
+[Présentation](slides/donnet_Dauphine_FillesMaths.html){.btn .btn-outline-primary}
 
 <br>

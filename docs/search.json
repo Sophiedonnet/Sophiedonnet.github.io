@@ -49,32 +49,46 @@
     "text": "Organization of workshops\nI co-organize the following coming events.\n\nWorkshop Statistiques au sommet de Rochebrune\nEcole chercheurs CESAB Analyse de réseaux d’interactions en écologie in Montpellier, 22 – 26 April 2024\nScientific bootcamp for high school girls Les mouettes savantes organized with Anna Bonnet and Marie-Pierre Etienne in Paimpont, 24 - 28 June 2024"
   },
   {
-    "objectID": "linearmodel.html",
-    "href": "linearmodel.html",
-    "title": "Linear model",
+    "objectID": "mediation.html",
+    "href": "mediation.html",
+    "title": "Médiation scientifique",
     "section": "",
-    "text": "You will find here the material I use for my Linear model Class.\n\nMain document \nSlides of the course\n\nIntroduction \nChap 1 : simple regression \nChap 2 : mutliple regression \nChap 3 : regression with factors \nChap 4 : a summary \n\nA few Rmd examples zip"
+    "text": "🇬🇧 English version\nImage de magnific\nJe m’engage pour encourager les jeunes, et tout particulièrement les jeunes filles, à s’orienter vers les carrières scientifiques. Les mathématiques et les statistiques attirent encore trop peu de filles, souvent faute de modèles auxquels s’identifier ou d’une image concrète de ce qu’est un métier de recherche.\nÀ travers les activités ci-dessous, j’essaie de montrer ce qu’est réellement mon métier et comment les mathématiques aident à répondre à des questions sur le vivant."
   },
   {
-    "objectID": "collaborators.html",
-    "href": "collaborators.html",
-    "title": "Collaborators",
-    "section": "",
-    "text": "My principle collaborators are and have been:\n\nNetworks : Pierre Barbillon, Stéphane Robin, Julien Chiquet, Julie Aubert, Isabelle Gounand (IEES, Paris)\nEcology : François Massol, Sonia Kefi\nSociology : Emmanuel Lazega\nBayesian statistics : Séverine Bord, Isabelle Albert, Eric Parent\nSHS Vanesse Labeyrie (CIRAD), Christine Raimond (CNRS), Matthieu Salpeteur (IRD)."
+    "objectID": "mediation.html#les-mouettes-savantes",
+    "href": "mediation.html#les-mouettes-savantes",
+    "title": "Médiation scientifique",
+    "section": "Les Mouettes Savantes",
+    "text": "Les Mouettes Savantes\n\nAvec Marie-Pierre Etienne, Anna Bonnet, Marie Perrot-Dockès et Juliette Legrand, nous organisons une semaine de stage réservée aux lycéennes de Seconde. Pour en savoir plus sur les Mouettes Savantes, vous pouvez regarder cette vidéo tournée lors de la première édition.\nProjet Moustique Tigre ici"
   },
   {
-    "objectID": "bayesian_stat.html",
-    "href": "bayesian_stat.html",
-    "title": "Bayesian statistics",
-    "section": "",
-    "text": "I often give classes on Bayesian Statistics. Here are a few slides that I use and that I will update soon.\nBayesian statistics for Latent variable models \n\nSlides [pdf]\nData example 1 : MCMC on non-linear mixed effects models.\nData example 2 : Variational Bayes and MCMC on Poisson mixture model"
+    "objectID": "mediation.html#fête-de-la-science",
+    "href": "mediation.html#fête-de-la-science",
+    "title": "Médiation scientifique",
+    "section": "Fête de la Science",
+    "text": "Fête de la Science\n\nLors de la Fête de la Science, je présente au grand public, et en particulier aux élèves, un poster sur la méthode de capture-marquage-recapture.\nTélécharger le poster"
   },
   {
-    "objectID": "Rpackages.html",
-    "href": "Rpackages.html",
-    "title": "Softwares",
+    "objectID": "mediation.html#présenter-mon-métier",
+    "href": "mediation.html#présenter-mon-métier",
+    "title": "Médiation scientifique",
+    "section": "Présenter mon métier",
+    "text": "Présenter mon métier\n\nJe présente régulièrement mon métier de chercheuse en apprentissage statistique pour le vivant à des élèves et des étudiant·es. Voici les transparents que j’ai utilisés lors de l’après midi des lycéennes à Dauphine 2026 .\nPrésentation"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Sophie Donnet",
     "section": "",
-    "text": "With my colleagues, I developped 2  packages available on the CRAN and on  GitHub. Both of them deal with statistical learning for network data. Please contact us for any questions or discussions.\n\nGREMLINS : S. Donnet, P. Barbillon. R-package for the statistical inference of multipartite network. Available on CRAN or github\nsbm : J. Chiquet, S. Donnet & P. Barbillon. R-package for Stochastic Blockmodels. Available github or CRAN\n\nPackages developed by my students:\n\ncolSBM by Saint Clair Chabert-Liddell et Louis Lacoste\nrobber by Saint Clair Chabert-Liddell\nMLVSBM by Saint Clair Chabert-Liddell\n\nmultiplexobs by Saint Clair Chabert-Liddell (post-doc)\nAuto-encoding-GPS-data by Saint Clair Chabert-Liddell (post-doc)\ncolvR by Barbara Bricout"
+    "text": "I am a statistic researcher at INRAE @ MIA Paris Saclay, member of the team SOLsTIS.\nCurrently, I am Vice head (DUA) of MIA Paris Saclay.\nOur lab is located at Campus Agro Paris-Saclay in Palaiseau (Plateau de Saclay)."
+  },
+  {
+    "objectID": "index.html#contact-information",
+    "href": "index.html#contact-information",
+    "title": "Sophie Donnet",
+    "section": "Contact information",
+    "text": "Contact information\n\n Bureau E4.215, Bâtiment recherche E, Campus agronomique Paris-Saclay\n UMR MIA-Paris-Saclay, AgroParisTech, INRAE,  22 place de l’Agronomie,  91120 Palaiseau\n +33 (0)1 89 10 09 38\n sophie [dot] donnet [at] inrae [dot] fr\n\n\n\nLast update on 15/12/26 \n Photo prise par Jean-Baptiste Denis à l’occasion de la journée en l’honneur de Eric Parent."
   },
   {
     "objectID": "biography.html",
@@ -98,32 +112,67 @@
     "text": "University curriculum\n\n2018 : Habilitation à Diriger les Recherches (HDR) Contributions à l’inférence statistique de modèles complexes \n2003 - 2006 : PhD in Statistics. Defended on 30/11/2006 at University Paris-Sud. Advisors : M. Lavielle et J.-B. Poline (INRIA-Neuropsin). Title : Inversion de données IRMf. Estimation et sélection de modèles.\n2002 - 2003 : Master 2 in Stochastic modeling and statistics at University Paris Sud.\n2001 - 2002 : Agrégation de mathématiques, option probabilités et statistique."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Sophie Donnet",
+    "objectID": "Rpackages.html",
+    "href": "Rpackages.html",
+    "title": "Softwares",
     "section": "",
-    "text": "I am a statistic researcher at INRAE @ MIA Paris Saclay, member of the team SOLsTIS.\nCurrently, I am Vice head (DUA) of MIA Paris Saclay.\nOur lab is located at Campus Agro Paris-Saclay in Palaiseau (Plateau de Saclay)."
+    "text": "With my colleagues, I developped 2  packages available on the CRAN and on  GitHub. Both of them deal with statistical learning for network data. Please contact us for any questions or discussions.\n\nGREMLINS : S. Donnet, P. Barbillon. R-package for the statistical inference of multipartite network. Available on CRAN or github\nsbm : J. Chiquet, S. Donnet & P. Barbillon. R-package for Stochastic Blockmodels. Available github or CRAN\n\nPackages developed by my students:\n\ncolSBM by Saint Clair Chabert-Liddell et Louis Lacoste\nrobber by Saint Clair Chabert-Liddell\nMLVSBM by Saint Clair Chabert-Liddell\n\nmultiplexobs by Saint Clair Chabert-Liddell (post-doc)\nAuto-encoding-GPS-data by Saint Clair Chabert-Liddell (post-doc)\ncolvR by Barbara Bricout"
   },
   {
-    "objectID": "index.html#contact-information",
-    "href": "index.html#contact-information",
-    "title": "Sophie Donnet",
-    "section": "Contact information",
-    "text": "Contact information\n\n Bureau E4.215, Bâtiment recherche E, Campus agronomique Paris-Saclay\n UMR MIA-Paris-Saclay, AgroParisTech, INRAE,  22 place de l’Agronomie,  91120 Palaiseau\n +33 (0)1 89 10 09 38\n sophie [dot] donnet [at] inrae [dot] fr\n\n\n\nLast update on 15/12/26 \n Photo prise par Jean-Baptiste Denis à l’occasion de la journée en l’honneur de Eric Parent."
+    "objectID": "bayesian_stat.html",
+    "href": "bayesian_stat.html",
+    "title": "Bayesian statistics",
+    "section": "",
+    "text": "I often give classes on Bayesian Statistics. Here are a few slides that I use and that I will update soon.\nBayesian statistics for Latent variable models \n\nSlides [pdf]\nData example 1 : MCMC on non-linear mixed effects models.\nData example 2 : Variational Bayes and MCMC on Poisson mixture model"
   },
   {
-    "objectID": "mouettes.html",
-    "href": "mouettes.html",
-    "title": "Les Mouettes Savantes",
+    "objectID": "collaborators.html",
+    "href": "collaborators.html",
+    "title": "Collaborators",
     "section": "",
-    "text": "Avec Marie-Pierre Etienne, Anna Bonnet, Marie Perrot-Dockès et Juliette Legrand, nous organisons une semaine de stage réservé aux lycéennes de Seconde. Si vous souhaitez en savoir plus sur les Mouettes Savantes, vous pouvez regarder cette vidéo tournée lors de la première édition.\nVous trouverez ici les ressources nécéssaires au projet “Moustique Tigre” que j’encadrerai lors des Mouettes Savantes 2026."
+    "text": "My principle collaborators are and have been:\n\nNetworks : Pierre Barbillon, Stéphane Robin, Julien Chiquet, Julie Aubert, Isabelle Gounand (IEES, Paris)\nEcology : François Massol, Sonia Kefi\nSociology : Emmanuel Lazega\nBayesian statistics : Séverine Bord, Isabelle Albert, Eric Parent\nSHS Vanesse Labeyrie (CIRAD), Christine Raimond (CNRS), Matthieu Salpeteur (IRD)."
+  },
+  {
+    "objectID": "linearmodel.html",
+    "href": "linearmodel.html",
+    "title": "Linear model",
+    "section": "",
+    "text": "You will find here the material I use for my Linear model Class.\n\nMain document \nSlides of the course\n\nIntroduction \nChap 1 : simple regression \nChap 2 : mutliple regression \nChap 3 : regression with factors \nChap 4 : a summary \n\nA few Rmd examples zip"
+  },
+  {
+    "objectID": "mediation_en.html",
+    "href": "mediation_en.html",
+    "title": "Science outreach",
+    "section": "",
+    "text": "🇫🇷 Version française\nImage by magnific\nI am committed to encouraging young people, and especially girls, to pursue scientific careers. Mathematics and statistics still attract too few girls, often because they lack role models they can identify with, or a concrete picture of what a research career looks like.\nThrough the activities below, I try to show what my job really is and how mathematics helps answer questions about the living world."
+  },
+  {
+    "objectID": "mediation_en.html#les-mouettes-savantes",
+    "href": "mediation_en.html#les-mouettes-savantes",
+    "title": "Science outreach",
+    "section": "Les Mouettes Savantes",
+    "text": "Les Mouettes Savantes\n\nWith Marie-Pierre Etienne, Anna Bonnet, Marie Perrot-Dockès and Juliette Legrand, I organize a one-week internship for girls in their first year of high school (Seconde). To learn more about the Mouettes Savantes, you can watch this video (in French), filmed during the first edition.\nTiger mosquito project (in French)"
+  },
+  {
+    "objectID": "mediation_en.html#fête-de-la-science",
+    "href": "mediation_en.html#fête-de-la-science",
+    "title": "Science outreach",
+    "section": "Fête de la Science",
+    "text": "Fête de la Science\nAt the Fête de la Science (France’s national science festival), I present a poster on the capture-mark-recapture method to the general public, and especially to school pupils.\nDownload the poster (in French)"
+  },
+  {
+    "objectID": "mediation_en.html#presenting-my-job",
+    "href": "mediation_en.html#presenting-my-job",
+    "title": "Science outreach",
+    "section": "Presenting my job",
+    "text": "Presenting my job\nI regularly present my job as a researcher in statistical learning for the life sciences to pupils and students. Here are the slides I used at the Après-midi des lycéennes at Université Paris Dauphine 2026, an afternoon event for high-school girls.\nSlides (in French)"
   },
   {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications",
     "section": "",
-    "text": "Last update on 17/11/26"
+    "text": "Last update on 15/12/26"
   },
   {
     "objectID": "publications.html#submitted-papers",
@@ -201,68 +250,5 @@
     "title": "Past and current students",
     "section": " Master 1",
     "text": "Master 1\nAntoine Malet (2024), Thomas Vrignaud (2019), Jocelyn Vanhonacker (2018), Wei Huang (2010)"
-  },
-  {
-    "objectID": "mediation.html",
-    "href": "mediation.html",
-    "title": "Médiation scientifique",
-    "section": "",
-    "text": "🇬🇧 English version\nImage de magnific\nJe m’engage pour encourager les jeunes, et tout particulièrement les jeunes filles, à s’orienter vers les carrières scientifiques. Les mathématiques et les statistiques attirent encore trop peu de filles, souvent faute de modèles auxquels s’identifier ou d’une image concrète de ce qu’est un métier de recherche.\nÀ travers les activités ci-dessous, j’essaie de montrer ce qu’est réellement mon métier et comment les mathématiques aident à répondre à des questions sur le vivant."
-  },
-  {
-    "objectID": "mediation.html#les-mouettes-savantes",
-    "href": "mediation.html#les-mouettes-savantes",
-    "title": "Médiation scientifique",
-    "section": "Les Mouettes Savantes",
-    "text": "Les Mouettes Savantes\n\nAvec Marie-Pierre Etienne, Anna Bonnet, Marie Perrot-Dockès et Juliette Legrand, nous organisons une semaine de stage réservée aux lycéennes de Seconde. Pour en savoir plus sur les Mouettes Savantes, vous pouvez regarder cette vidéo tournée lors de la première édition.\nProjet Moustique Tigre ici"
-  },
-  {
-    "objectID": "mediation.html#fête-de-la-science",
-    "href": "mediation.html#fête-de-la-science",
-    "title": "Médiation scientifique",
-    "section": "Fête de la Science",
-    "text": "Fête de la Science\n\nLors de la Fête de la Science, je présente au grand public, et en particulier aux élèves, un poster sur la méthode de capture-marquage-recapture.\nTélécharger le poster"
-  },
-  {
-    "objectID": "mediation.html#presenting-my-job",
-    "href": "mediation.html#presenting-my-job",
-    "title": "Science outreach",
-    "section": "Presenting my job",
-    "text": "Presenting my job\n\nI regularly present my job as a researcher in statistics to pupils and students. These are the slides I used recently ([CONTEXT]).\nDownload the slides"
-  },
-  {
-    "objectID": "mediation.html#présenter-mon-métier",
-    "href": "mediation.html#présenter-mon-métier",
-    "title": "Médiation scientifique",
-    "section": "Présenter mon métier",
-    "text": "Présenter mon métier\n\nJe présente régulièrement mon métier de chercheuse en apprentissage statistique pour le vivant à des élèves et des étudiant·es. Voici les transparents que j’ai utilisés lors de l’après midi des lycéennes à Dauphine 2026 .\nPrésentation"
-  },
-  {
-    "objectID": "mediation_en.html",
-    "href": "mediation_en.html",
-    "title": "Science outreach",
-    "section": "",
-    "text": "🇫🇷 Version française\nImage by magnific\nI am committed to encouraging young people, and especially girls, to pursue scientific careers. Mathematics and statistics still attract too few girls, often because they lack role models they can identify with, or a concrete picture of what a research career looks like.\nThrough the activities below, I try to show what my job really is and how mathematics helps answer questions about the living world."
-  },
-  {
-    "objectID": "mediation_en.html#les-mouettes-savantes",
-    "href": "mediation_en.html#les-mouettes-savantes",
-    "title": "Science outreach",
-    "section": "Les Mouettes Savantes",
-    "text": "Les Mouettes Savantes\n\nWith Marie-Pierre Etienne, Anna Bonnet, Marie Perrot-Dockès and Juliette Legrand, I organize a one-week internship for girls in their first year of high school (Seconde). To learn more about the Mouettes Savantes, you can watch this video (in French), filmed during the first edition.\nTiger mosquito project (in French)"
-  },
-  {
-    "objectID": "mediation_en.html#fête-de-la-science",
-    "href": "mediation_en.html#fête-de-la-science",
-    "title": "Science outreach",
-    "section": "Fête de la Science",
-    "text": "Fête de la Science\nAt the Fête de la Science (France’s national science festival), I present a poster on the capture-mark-recapture method to the general public, and especially to school pupils.\nDownload the poster (in French)"
-  },
-  {
-    "objectID": "mediation_en.html#presenting-my-job",
-    "href": "mediation_en.html#presenting-my-job",
-    "title": "Science outreach",
-    "section": "Presenting my job",
-    "text": "Presenting my job\nI regularly present my job as a researcher in statistical learning for the life sciences to pupils and students. Here are the slides I used at the Après-midi des lycéennes at Université Paris Dauphine 2026, an afternoon event for high-school girls.\nSlides (in French)"
   }
 ]
